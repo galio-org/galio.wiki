@@ -3,17 +3,17 @@
 These wiki pages are primarily intended to aid in helping our community understand the future of Galio and showcase the principal and the most important information. User **documentation** can be found at http://galio.io/docs.
 
 ## Roadmap
-Galio's version at the moment is: 0.4 .
+Galio's version at the moment is 0.4.
 
 We're using the [projects tab](https://github.com/galio-org/galio/projects) in order to stay in sync with everything that's going on with Galio. 
 ### v0.5
 
 **Components**:
-- [ ] Check Box
-- [ ] Radio Button
+- [ ] Check Box [#57](https://github.com/galio-org/galio/issues/57)
+- [ ] Radio Button [#57](https://github.com/galio-org/galio/issues/57)
 - [ ] Switch
-- [ ] Slider
-- [ ] Segment
+- [ ] Slider [#59](https://github.com/galio-org/galio/issues/59)
+- [ ] Segment [#58](https://github.com/galio-org/galio/issues/58)
 - [ ] Icon 
 
 **Screens**:
