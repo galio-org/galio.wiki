@@ -11,15 +11,13 @@ We're using the [projects tab](https://github.com/galio-org/galio/projects) in o
 **Components**:
 - [ ] Check Box [#57](https://github.com/galio-org/galio/issues/57)
 - [ ] Radio Button [#57](https://github.com/galio-org/galio/issues/57)
-- [ ] Switch
+- [ ] Switch [#60](https://github.com/galio-org/galio/issues/60)
 - [ ] Slider [#59](https://github.com/galio-org/galio/issues/59)
 - [ ] Segment [#58](https://github.com/galio-org/galio/issues/58)
 - [ ] Icon 
 
 **Screens**:
-- [ ] Profile Screen
-- [ ] Product Screen
-- [ ] Category Page
+- [ ] Segment Screen/Settings Screen [#61](https://github.com/galio-org/galio/issues/61)
 
 **Docs**:
 - [ ] Check Box _page_
