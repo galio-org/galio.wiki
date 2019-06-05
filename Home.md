@@ -9,11 +9,11 @@ We're using the [projects tab](https://github.com/galio-org/galio/projects) in o
 ### v0.6
 
 **Components**:
-- [ ] Toast notification
-- [ ] Deck Swiper 
-- [ ] Accordion
+- [ ] Toast notification [#86](https://github.com/galio-org/galio/issues/86)
+- [ ] Deck Swiper [#87](https://github.com/galio-org/galio/issues/87)
+- [ ] Accordion [#88](https://github.com/galio-org/galio/issues/88)
 - [ ] Segment [#58](https://github.com/galio-org/galio/issues/58)
-- [ ] Icon Remove Expo
+- [ ] Icon Remove Expo [#89](https://github.com/galio-org/galio/issues/89)
 
 **Screens**:
 - [ ] Segment Screen/Settings Screen [#61](https://github.com/galio-org/galio/issues/61)
@@ -30,6 +30,7 @@ We're using the [projects tab](https://github.com/galio-org/galio/projects) in o
 - [ ] React version for **examples** and **master** branches
 - [ ] galio version update for **examples** app
 
-⚠️In construction -- Issues to be created for each and every task, design files included and labels assigned.⚠️
+
+Check out our [CONTRIBUTING](https://github.com/galio-org/galio/blob/master/CONTRIBUTING.md) file if you have any questions regarding contribution.
 
 ### Check out our [Gitter](https://gitter.im/galio-community)! We ❤️ questions!
