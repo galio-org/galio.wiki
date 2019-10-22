@@ -15,7 +15,7 @@ As you can see there's a lot of issues open. These issues have different labels 
 If an issue doesn't have the 'Issue Taken' label, take a look at it and decide for yourself if you'd like to participate or not. We have special labels for beginners called 'good for beginners' so if you're not that confident regarding your skills, you can always try one of those issues. 
 
 ## Branches
-As we've written in our [CONTRIBUTING](https://github.com/galio-org/galio/blob/master/CONTRIBUTING.md) file, we have 4 different main branches. 
+As we've written in our [CONTRIBUTING](https://github.com/galio-org/galio/blob/master/CONTRIBUTING.md) file, we have 3 different main branches. 
 
 Always try to explain whatever you've done in your commits the best you can at the time you're submitting a new PR.
 
